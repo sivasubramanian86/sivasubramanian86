@@ -89,6 +89,9 @@
 
 <!--START_SECTION:badges-->
 <p align="center">
+<a href="https://www.credly.com/badges/ce7ae4ff-e089-4770-a125-d7b50b276ebe" target="_blank" rel="noopener noreferrer" title="Cloud Technical Series October 2026: Gemini at Work">
+  <img src="https://images.credly.com/images/db09a856-ad54-472d-abea-ad721bce7736/blob" width="85" height="85" alt="Cloud Technical Series October 2026: Gemini at Work" />
+</a>
 <a href="https://www.credly.com/badges/1765bb15-904b-4dd0-b431-c8810b12c942" target="_blank" rel="noopener noreferrer" title="Professional Cloud Architect Certification">
   <img src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" width="85" height="85" alt="Professional Cloud Architect Certification" />
 </a>
